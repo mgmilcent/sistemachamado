@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Chamados - Aluno</title>
+
+    <link rel="stylesheet" href="src/css/aluno.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- ESQUERDA -->
+        <section class="left">
+
+            <header>
+                <h1>Forum Alunos</h1>
+            </header>
+
+            <h2>Chamados abertos</h2>
+
+            <div class="chamados">
+
+                <div class="chamado">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <div class="infos">
+                        <p>[{numeroChamado}] {titulo do chamado}</p>
+                        <span>{nameUser}</span>
+                        <small>{Materias}</small>
+                    </div>
+
+                    <div class="status">
+                        Status
+                    </div>
+
+                    <div class="data">
+                        <p>{Data de criação do Chamado}</p>
+                        <span>{Prioridade}</span>
+                    </div>
+
+                </div>
+
+                <div class="chamado">
+                    <i class="fa-solid fa-user"></i>
+
+                    <div class="infos">
+                        <p>[{numeroChamado}] {titulo do chamado}</p>
+                        <span>{nameUser}</span>
+                        <small>{Materias}</small>
+                    </div>
+
+                    <div class="status">
+                        Status
+                    </div>
+
+                    <div class="data">
+                        <p>{Data de criação do Chamado}</p>
+                        <span>{Prioridade}</span>
+                    </div>
+
+                </div>
+
+                <div class="chamado">
+                    <i class="fa-solid fa-user"></i>
+
+                    <div class="infos">
+                        <p>[{numeroChamado}] {titulo do chamado}</p>
+                        <span>{nameUser}</span>
+                        <small>{Materias}</small>
+                    </div>
+
+                    <div class="status">
+                        Status
+                    </div>
+
+                    <div class="data">
+                        <p>{Data de criação do Chamado}</p>
+                        <span>{Prioridade}</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h2>Cursos</h2>
+
+            <div class="cursos">
+
+                <div class="curso-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <div class="curso-info">
+                        <p>{nomeProfessor}</p>
+                        <span>{nomeCurso}</span>
+                    </div>
+
+                    <div class="curso-extra">
+                        <p>{Horario}</p>
+                        <span>{QntAluno}</span>
+                    </div>
+                </div>
+
+                <div class="curso-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <div class="curso-info">
+                        <p>{nomeProfessor}</p>
+                        <span>{nomeCurso}</span>
+                    </div>
+
+                    <div class="curso-extra">
+                        <p>{Horario}</p>
+                        <span>{QntAluno}</span>
+                    </div>
+                </div>
+
+                <div class="curso-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <div class="curso-info">
+                        <p>{nomeProfessor}</p>
+                        <span>{nomeCurso}</span>
+                    </div>
+
+                    <div class="curso-extra">
+                        <p>{Horario}</p>
+                        <span>{QntAluno}</span>
+                    </div>
+                </div>
+
+                <div class="curso-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <div class="curso-info">
+                        <p>{nomeProfessor}</p>
+                        <span>{nomeCurso}</span>
+                    </div>
+
+                    <div class="curso-extra">
+                        <p>{Horario}</p>
+                        <span>{QntAluno}</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <aside class="right">
+
+            <div class="topo">
+                <h3>Olá, {name}!</h3>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="search">
+
+                <input type="text" placeholder="Buscar">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+
+            <div class="acoes">
+
+                <button>
+                    <i class="fa-solid fa-inbox"></i>
+                    Notificações
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-book-open"></i>
+                    Nova Matrícula
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-briefcase-medical"></i>
+                    Abrir Chamado
+                </button>
+
+            </div>
+
+        </aside>
+
+    </main>
+    <script src="src/js/aluno.js"></script>
+</body>
+
+</html>

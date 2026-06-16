@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórum - Aluno</title>
+  <link rel="stylesheet" href="src/css/forum-aluno.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- ESQUERDA -->
+    <section class="left">
+
+      <header>
+        <h1>Fórum de Dúvidas</h1>
+        <a href="aluno.html" class="btn-voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+      </header>
+
+      <div class="nova-pergunta">
+        <input type="text" id="inputPergunta" placeholder="Digite sua dúvida...">
+        <select id="selectMateria">
+          <option value="">Matéria</option>
+          <option value="Matemática">Matemática</option>
+          <option value="Português">Português</option>
+          <option value="História">História</option>
+          <option value="Ciências">Ciências</option>
+        </select>
+        <button id="btnPerguntar"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+      </div>
+
+      <h2>Perguntas</h2>
+
+      <div class="perguntas" id="listaPerguntas">
+        <!-- renderizado via JS -->
+      </div>
+
+    </section>
+
+    <!-- DIREITA -->
+    <aside class="right">
+
+      <div class="topo">
+        <h3 id="nomeAluno">Olá!</h3>
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="chat-area" id="chatArea">
+        <div class="chat-placeholder">
+          <i class="fa-solid fa-comments"></i>
+          <p>Selecione uma pergunta para ver o chat</p>
+        </div>
+      </div>
+
+      <div class="chat-input" id="chatInput" style="display:none">
+        <input type="text" id="inputMensagem" placeholder="Digite uma mensagem...">
+        <button id="btnEnviarMsg"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+
+    </aside>
+
+  </main>
+
+  <script src="src/js/forum-aluno.js"></script>
+</body>
+</html>

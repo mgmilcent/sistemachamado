@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Chamados - Professor</title>
+    <link rel="stylesheet" href="src/css/professor.css">
+
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <section class="left-panel">
+
+            <header class="header">
+                <h2>Você tem {quantChamados} abertos</h2>
+            </header>
+
+            <div class="section">
+                <h3>Matérias</h3>
+
+                <div class="box">
+
+                    <div class="ticket">
+                        <div class="ticket-user">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div class="ticket-info">
+                            <p>[{numeroChamado}] {titulo do chamado}</p>
+                            <span>{nameUser}</span>
+                            <small>{Materias}</small>
+                        </div>
+
+                        <div class="ticket-status">
+                            <span>Status</span>
+                        </div>
+
+                        <div class="ticket-date">
+                            <p>{Data de criação}</p>
+                            <small>{Prioridade}</small>
+                        </div>
+                    </div>
+
+                    <div class="ticket">
+                        <div class="ticket-user">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div class="ticket-info">
+                            <p>[{numeroChamado}] {titulo do chamado}</p>
+                            <span>{nameUser}</span>
+                            <small>{Materias}</small>
+                        </div>
+
+                        <div class="ticket-status">
+                            <span>Status</span>
+                        </div>
+
+                        <div class="ticket-date">
+                            <p>{Data de criação}</p>
+                            <small>{Prioridade}</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Turmas</h3>
+
+                <div class="box">
+
+                    <div class="ticket">
+                        <div class="ticket-user">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div class="ticket-info">
+                            <p>[{numeroChamado}] {titulo do chamado}</p>
+                            <span>{nameUser}</span>
+                            <small>{Turma}</small>
+                        </div>
+
+                        <div class="ticket-status">
+                            <span>Status</span>
+                        </div>
+
+                        <div class="ticket-date">
+                            <p>{Data de criação}</p>
+                            <small>{Prioridade}</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <aside class="right-panel">
+
+            <div class="user-area">
+                <span>Olá, {name}!</span>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="stats">
+
+                <div class="card">
+                    <h1>12</h1>
+                    <p>Solicitações em Aberto</p>
+                </div>
+
+                <div class="card">
+                    <h1>7</h1>
+                    <p>Solicitações em Execução</p>
+                </div>
+
+                <div class="card">
+                    <h1>3</h1>
+                    <p>Solicitações em Aguardo</p>
+                </div>
+
+                <div class="card">
+                    <h1>5</h1>
+                    <p>Solicitações Finalizadas</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+    <script src="src/js/professor.js"></script>
+</body>
+</html>
